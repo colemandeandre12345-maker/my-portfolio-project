@@ -448,3 +448,5 @@ details .checks li { font-size: 14.5px; }
   background: #fff; color: var(--violet); box-shadow: var(--pop); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1);
 }
 .socials a:hover { transform: translateY(-3px) rotate(-6deg); color: var(--pink); }
+.btn-ghost-small { background: #fff; color: var(--ink); border-color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.btn-ghost-small:hover { box-shadow: 4px 4px 0 var(--pink); }

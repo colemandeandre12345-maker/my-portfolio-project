@@ -78,6 +78,9 @@ function Nav() {
               {label}
             </a>
           ))}
+          <a href={profile.resume} className="btn btn-small btn-ghost-small" target="_blank" rel="noreferrer">
+            <Icon name="download" /> Resume
+          </a>
           <a href={profile.phoneHref} className="btn btn-small">
             <Icon name="phone" /> Call me
           </a>
@@ -107,8 +110,8 @@ function Hero() {
             <a href="#projects" className="btn">
               See my projects <Icon name="arrow" />
             </a>
-            <a href={profile.phoneHref} className="btn btn-ghost">
-              <Icon name="phone" /> {profile.phone}
+            <a href={profile.resume} className="btn btn-ghost" download>
+              <Icon name="download" /> Download resume
             </a>
           </div>
           <div className="socials">
@@ -117,6 +120,9 @@ function Hero() {
             </a>
             <a href={profile.phoneHref} aria-label="Phone">
               <Icon name="phone" />
+            </a>
+            <a href={profile.resume} aria-label="Resume (PDF)" target="_blank" rel="noreferrer">
+              <Icon name="download" />
             </a>
           </div>
         </div>
@@ -395,6 +401,9 @@ function Contact() {
             </a>
             <a href={profile.phoneHref} className="btn btn-outline-light">
               <Icon name="phone" /> {profile.phone}
+            </a>
+            <a href={profile.resume} className="btn btn-outline-light" download>
+              <Icon name="download" /> Resume (PDF)
             </a>
           </div>
           <p className="contact-loc">📍 {profile.location}</p>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Kevin Barber — Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: Letter; margin: 0.35in 0.5in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Plus Jakarta Sans', Arial, sans-serif; color: #1b1640; font-size: 9.1pt; line-height: 1.38; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { padding: 0; }
+  .bar { height: 6px; border-radius: 6px; margin-bottom: 14px; background: linear-gradient(90deg, #ff4d8d, #6c4cff 45%, #3a86ff 70%, #00b894); }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: 9px; border-bottom: 1.5px solid #ece8fb; }
+  h1 { font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 27pt; line-height: 1; letter-spacing: -0.03em; font-weight: 800; }
+  .title { font-weight: 700; font-size: 11.5pt; margin-top: 4px; color: #6c4cff; }
+  .contact { text-align: right; font-size: 8.8pt; line-height: 1.55; color: #3c3860; }
+  .contact a { color: #6c4cff; text-decoration: none; font-weight: 600; }
+  h2 { font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 11.5pt; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; margin: 11px 0 5px; display: flex; align-items: center; gap: 8px; }
+  h2::before { content: ''; width: 10px; height: 10px; border-radius: 3px; background: var(--c, #6c4cff); }
+  .summary { color: #3c3860; }
+  .job { margin-bottom: 7px; page-break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .job h3 { font-size: 10.5pt; font-weight: 700; }
+  .job h3 span { color: var(--c); }
+  .when { font-size: 8.8pt; font-weight: 600; color: #5d5a7a; white-space: nowrap; }
+  ul { padding-left: 14px; margin-top: 3px; }
+  li { margin-bottom: 0.5px; color: #3c3860; }
+  li::marker { color: var(--c, #6c4cff); }
+  .tech { font-size: 8.6pt; color: #5d5a7a; margin-top: 2px; }
+  .tech b { color: var(--c); font-weight: 600; }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+  .proj { page-break-inside: avoid; }
+  .proj strong { color: var(--c); }
+  .proj p { color: #3c3860; font-size: 8.7pt; }
+  .skills { display: grid; grid-template-columns: 112px 1fr; gap: 1px 10px; }
+  .skills dt { font-weight: 700; }
+  .skills dd { color: #3c3860; }
+  .certs { columns: 1; }
+  .more { margin-top: 6px; font-size: 8.8pt; color: #5d5a7a; }
+  .more a { color: #6c4cff; font-weight: 600; text-decoration: none; }
+.bottom { display: block; }
+  .certs { display: block; }
+  body { zoom: 0.895; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="bar"></div>
+  <header>
+    <div>
+      <h1>Kevin Barber</h1>
+      <div class="title">Senior Software Engineer</div>
+    </div>
+    <div class="contact">
+      Washington DC-Baltimore Area<br />
+      <a href="tel:+18722465693">(872) 246-5693</a><br />
+      <a href="mailto:colemandeandre12345@gmail.com">colemandeandre12345@gmail.com</a><br />
+      <a href="https://github.com/colemandeandre12345-maker/my-portfolio-project">github.com/colemandeandre12345-maker</a>
+    </div>
+  </header>
+
+  <h2 style="--c:#ff4d8d">Summary</h2>
+  <p class="summary">Software engineer with 7+ years building full-stack business platforms in Python, PHP and MySQL. I design the data model, build the APIs and ship the dashboards for workflows, CRM, inventory, hiring, finance and monitoring. I add AI where it saves real time: extracting contract terms, summarizing documents, explaining errors and answering questions about code.</p>
+
+  <h2 style="--c:#6c4cff">Experience</h2>
+  <div class="job" style="--c:#ff4d8d">
+    <div class="job-head"><h3>Senior Software Engineer · <span>AutoBridge Systems</span></h3><span class="when">Nov 2025 – Present · Washington DC-Baltimore Area</span></div>
+    <ul>
+      <li>Lead the design and build of AI-assisted platforms for system monitoring, document intelligence and developer knowledge</li>
+      <li>Design backend services and APIs that check service availability and response times, open incidents and alert the team</li>
+      <li>Build AI features that extract key terms from contracts, summarize documents and answer questions with references to the source</li>
+      <li>Set system architecture, review code and guide other developers on design decisions</li>
+    </ul>
+    <p class="tech"><b>Tech:</b> Python, REST APIs, SQL, AI / LLM APIs, GitHub API</p>
+  </div>
+  <div class="job" style="--c:#6c4cff">
+    <div class="job-head"><h3>Software Developer II · <span>Freedom Software</span></h3><span class="when">Dec 2023 – Nov 2025</span></div>
+    <ul>
+      <li>Built multi-user business platforms for hiring, field service, financial analysis and asset management</li>
+      <li>Developed role-based platforms with scheduling, file uploads and PDF resume parsing</li>
+      <li>Built Excel and CSV import pipelines feeding financial dashboards, period comparisons and AI summaries</li>
+      <li>Added map views and mobile-friendly screens so field teams can update jobs and upload photos on site</li>
+    </ul>
+    <p class="tech"><b>Tech:</b> Python, JavaScript, MySQL, maps, AI summaries</p>
+  </div>
+  <div class="job" style="--c:#3a86ff">
+    <div class="job-head"><h3>Software Developer · <span>KDB Development</span></h3><span class="when">May 2021 – Jun 2023</span></div>
+    <ul>
+      <li>Built approval workflows that route requests to the right person, with email notifications and a full audit history</li>
+      <li>Designed relational schemas for customers, sales pipelines, products, warehouses and purchase orders</li>
+      <li>Delivered reporting dashboards, low-stock alerts and role-based access control</li>
+    </ul>
+    <p class="tech"><b>Tech:</b> PHP, MySQL, Python, JavaScript, REST APIs</p>
+  </div>
+  <div class="job" style="--c:#00b894">
+    <div class="job-head"><h3>Software Developer · <span>Taoti Creative</span></h3><span class="when">Mar 2019 – Jul 2022 · United States</span></div>
+    <ul>
+      <li>Built and maintained websites and web applications for agency clients</li>
+      <li>Built custom WordPress themes and plugins to match each client’s design and content needs</li>
+      <li>Developed PHP and MySQL features, forms and third-party integrations, and handled ongoing support after launch</li>
+    </ul>
+    <p class="tech"><b>Tech:</b> WordPress, PHP, MySQL, JavaScript, HTML / CSS</p>
+  </div>
+
+  <h2 style="--c:#00b894">Selected Projects</h2>
+  <div class="projects">
+    <div class="proj" style="--c:#6c4cff"><strong>ContractIQ</strong> · AI document management<p>Extracts dates, payment terms and deadlines from PDF and Word contracts; Q&amp;A over documents and deadline alerts.</p></div>
+    <div class="proj" style="--c:#ff4d8d"><strong>SentinelOps AI</strong> · System monitoring<p>Checks website and API uptime and response times, opens incidents with email alerts and suggests causes from logs.</p></div>
+    <div class="proj" style="--c:#3a86ff"><strong>DevKnowledge AI</strong> · Codebase assistant<p>Connects a GitHub repository and answers natural-language questions about the code, with source-file references.</p></div>
+    <div class="proj" style="--c:#00b894"><strong>FinSight Enterprise</strong> · Financial analysis<p>Turns Excel and CSV imports into cash-flow reports, period comparisons and AI summaries that flag unusual expenses.</p></div>
+    <div class="proj" style="--c:#8e44ec"><strong>WorkFlowPro</strong> · Process automation<p>Custom approval flows for expenses, purchases and leave, with automatic routing, notifications and full history.</p></div>
+    <div class="proj" style="--c:#20bf6b"><strong>FieldService Pro</strong> · Field service management<p>Job assignment with map views, a mobile-friendly technician app, photo uploads and completion reports.</p></div>
+  </div>
+  <p class="more">More platforms (StockPilot, ClientBridge, TalentTrack, GeoAsset Intelligence) in the <a href="https://github.com/colemandeandre12345-maker/my-portfolio-project">portfolio repository</a>.</p>
+
+  <div class="bottom">
+    <div>
+  <h2 style="--c:#ff9f1c">Skills</h2>
+  <dl class="skills">
+    <dt>Core</dt><dd>Software Design, Software Development, Software Systems Engineering</dd>
+    <dt>Languages</dt><dd>Python, PHP, JavaScript, SQL, HTML / CSS</dd>
+    <dt>Backend &amp; APIs</dt><dd>REST APIs, authentication, user permissions, scheduled jobs, email notifications, third-party integrations</dd>
+    <dt>Data</dt><dd>MySQL, relational database design, Excel / CSV import, reporting, dashboards</dd>
+    <dt>AI</dt><dd>Document extraction, summaries, natural-language search, log analysis</dd>
+    <dt>Web</dt><dd>WordPress themes and plugins, responsive mobile-friendly UI, maps</dd>
+  </dl>
+
+    </div>
+    <div>
+  <h2 style="--c:#e84393">Certifications</h2>
+  <ul class="certs">
+    <li>Edchart Certified Advanced PHP &amp; MySQL Developer Subject Matter Expert</li>
+    <li>Edchart Certified Python Full Stack Developer Subject Matter Expert</li>
+    <li>Edchart WordPress Developer Subject Matter Expert</li>
+  </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

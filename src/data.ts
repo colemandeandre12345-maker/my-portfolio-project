@@ -13,6 +13,7 @@ export const profile = {
   phone: '(872) 246-5693',
   phoneHref: 'tel:+18722465693',
   email: 'colemandeandre12345@gmail.com',
+  resume: '/kevin-barber-resume.pdf',
 }
 
 export const heroStats = [
