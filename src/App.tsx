@@ -111,6 +111,14 @@ function Hero() {
               <Icon name="phone" /> {profile.phone}
             </a>
           </div>
+          <div className="socials">
+            <a href={`mailto:${profile.email}`} aria-label="Email">
+              <Icon name="mail" />
+            </a>
+            <a href={profile.phoneHref} aria-label="Phone">
+              <Icon name="phone" />
+            </a>
+          </div>
         </div>
         <HeroCard />
       </div>
@@ -379,10 +387,13 @@ function Contact() {
           <h2>Got a process that’s stuck in spreadsheets and email?</h2>
           <p>
             I build the platform that replaces it: workflows, dashboards, integrations and AI features your team will
-            actually use. Give me a call and tell me about your project.
+            actually use. Call or email me and tell me about your project.
           </p>
           <div className="hero-actions center">
-            <a href={profile.phoneHref} className="btn btn-light">
+            <a href={`mailto:${profile.email}`} className="btn btn-light">
+              <Icon name="mail" /> {profile.email}
+            </a>
+            <a href={profile.phoneHref} className="btn btn-outline-light">
               <Icon name="phone" /> {profile.phone}
             </a>
           </div>

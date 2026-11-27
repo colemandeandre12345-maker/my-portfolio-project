@@ -12,6 +12,7 @@ export const profile = {
   location: 'Washington DC-Baltimore Area',
   phone: '(872) 246-5693',
   phoneHref: 'tel:+18722465693',
+  email: 'colemandeandre12345@gmail.com',
 }
 
 export const heroStats = [

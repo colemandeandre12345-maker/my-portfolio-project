@@ -436,3 +436,15 @@ details .checks li { font-size: 14.5px; }
   .stat { padding: 18px; }
   .stat strong { font-size: 30px; }
 }
+
+/* Contact buttons and hero contact icons */
+.btn-outline-light { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .8); box-shadow: none; }
+.btn-outline-light:hover { background: rgba(255, 255, 255, .15); box-shadow: none; }
+.contact .btn { font-size: 18px; }
+.contact .btn-light { word-break: break-all; }
+.socials { display: flex; gap: 12px; margin-top: 26px; }
+.socials a {
+  display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; font-size: 19px;
+  background: #fff; color: var(--violet); box-shadow: var(--pop); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1);
+}
+.socials a:hover { transform: translateY(-3px) rotate(-6deg); color: var(--pink); }
